@@ -1,0 +1,38 @@
+mode = "dark"
+
+# Senna helmet gold: the signature accent
+accent = "#f2c14e"
+# Midnight harbour & asphalt selection
+selection = "#24355e"
+# Harbour mist
+muted = "#7884a6"
+
+# The Mediterranean at night
+background = "#0b1122"
+dark_background = "#070b18"
+darker_background = "#04070f"
+lighter_background = "#19233f"
+
+# White stone of the old town
+foreground = "#f0ece2"
+dark_foreground = "#9aa3bd"
+light_foreground = "#d9d6d0"
+bright_foreground = "#fffdf7"
+
+# Kerb, helmet gold, tunnel lamps, helmet green, pool, sea and dusk
+red = "#ef444e"
+yellow = "#f2c14e"
+orange = "#f5955a"
+green = "#34b86a"
+cyan = "#3cc4d0"
+blue = "#6b9bf7"
+magenta = "#c98adf"
+brown = "#b0885a"
+
+# The same colors under the floodlights
+bright_red = "#ff767d"
+bright_yellow = "#ffda85"
+bright_green = "#63d991"
+bright_cyan = "#7fe2ea"
+bright_blue = "#9dbdff"
+bright_magenta = "#dfb2ef"
